@@ -1,0 +1,2186 @@
+{
+    "id": "275e6caf-1620-4f92-b4df-082a249836d2",
+    "revision": 0,
+    "last_node_id": 72,
+    "last_link_id": 185,
+    "nodes": [
+        {
+            "id": 26,
+            "type": "PulidFluxModelLoader",
+            "pos": {
+                "0": -1552.328125,
+                "1": -1266.828857421875
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 59.015254974365234
+            },
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "PULIDFLUX",
+                    "localized_name": "PULIDFLUX",
+                    "name": "PULIDFLUX",
+                    "type": "PULIDFLUX",
+                    "links": [
+                        26
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "PulidFluxModelLoader"
+            },
+            "widgets_values": [
+                "pulid_flux_v0.9.1.safetensors"
+            ]
+        },
+        {
+            "id": 28,
+            "type": "PulidFluxInsightFaceLoader",
+            "pos": {
+                "0": -1553.556640625,
+                "1": -1064.2279052734375
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 58
+            },
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "FACEANALYSIS",
+                    "localized_name": "FACEANALYSIS",
+                    "name": "FACEANALYSIS",
+                    "type": "FACEANALYSIS",
+                    "links": [
+                        28
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "PulidFluxInsightFaceLoader"
+            },
+            "widgets_values": [
+                "CPU"
+            ]
+        },
+        {
+            "id": 27,
+            "type": "PulidFluxEvaClipLoader",
+            "pos": {
+                "0": -1551.347412109375,
+                "1": -1148.6856689453125
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 26
+            },
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "EVA_CLIP",
+                    "localized_name": "EVA_CLIP",
+                    "name": "EVA_CLIP",
+                    "type": "EVA_CLIP",
+                    "links": [
+                        27
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "PulidFluxEvaClipLoader"
+            },
+            "widgets_values": []
+        },
+        {
+            "id": 48,
+            "type": "VAELoader",
+            "pos": {
+                "0": 2652.615478515625,
+                "1": -1057.627685546875
+            },
+            "size": {
+                "0": 357.5120849609375,
+                "1": 58
+            },
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "localized_name": "VAE",
+                    "name": "VAE",
+                    "type": "VAE",
+                    "links": [
+                        51
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "VAELoader"
+            },
+            "widgets_values": [
+                "ae.sft"
+            ]
+        },
+        {
+            "id": 32,
+            "type": "Fast Bypasser (rgthree)",
+            "pos": {
+                "0": -554.758056640625,
+                "1": -1697.13671875
+            },
+            "size": {
+                "0": 338.6419372558594,
+                "1": 78
+            },
+            "flags": {},
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+                {
+                    "dir": 3,
+                    "name": "Apply PuLID Flux",
+                    "type": "*",
+                    "link": 30
+                },
+                {
+                    "dir": 3,
+                    "name": "",
+                    "type": "*",
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "dir": 4,
+                    "label": "可选连接",
+                    "name": "OPT_CONNECTION",
+                    "type": "*",
+                    "links": [
+                        77
+                    ]
+                }
+            ],
+            "properties": {
+                "toggleRestriction": "default",
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65
+            }
+        },
+        {
+            "id": 45,
+            "type": "BasicScheduler",
+            "pos": {
+                "0": 1501.1986083984375,
+                "1": -1076.279052734375
+            },
+            "size": {
+                "0": 315,
+                "1": 106
+            },
+            "flags": {},
+            "order": 21,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 146
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "Sigmas",
+                    "localized_name": "Sigmas",
+                    "name": "SIGMAS",
+                    "type": "SIGMAS",
+                    "links": [
+                        49
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "BasicScheduler"
+            },
+            "widgets_values": [
+                "simple",
+                30,
+                1
+            ]
+        },
+        {
+            "id": 16,
+            "type": "DualCLIPLoader",
+            "pos": {
+                "0": -617.45068359375,
+                "1": -506.4696350097656
+            },
+            "size": {
+                "0": 315,
+                "1": 130
+            },
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        66,
+                        79
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "DualCLIPLoader"
+            },
+            "widgets_values": [
+                "t5xxl_fp8_e4m3fn",
+                "clip_l",
+                "flux",
+                "default"
+            ]
+        },
+        {
+            "id": 67,
+            "type": "LoraLoader",
+            "pos": {
+                "0": -132.11505126953125,
+                "1": -1094.9757080078125
+            },
+            "size": {
+                "0": 315,
+                "1": 126
+            },
+            "flags": {},
+            "order": 19,
+            "mode": 4,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 103
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIPCLIP",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 104
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        108,
+                        121
+                    ]
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        109
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+                "清秀干净帅哥_超真实人像摄影_你的心动男嘉宾",
+                0.1,
+                0.8
+            ],
+            "_widget_cache_map": {
+                "清秀干净帅哥_超真实人像摄影_你的心动男嘉宾": {
+                    "name": "清秀干净帅哥_超真实人像摄影_你的心动男嘉宾",
+                    "baseType": 19,
+                    "value": "2f5ad403c5674b8285fa866b05633ab6"
+                }
+            }
+        },
+        {
+            "id": 66,
+            "type": "LoraLoader",
+            "pos": {
+                "0": -132.11505126953125,
+                "1": -1271.28466796875
+            },
+            "size": {
+                "0": 315,
+                "1": 126
+            },
+            "flags": {},
+            "order": 18,
+            "mode": 4,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 98
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIPCLIP",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 99
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        103,
+                        120
+                    ]
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        104
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+                "苏-FLUX小红书男生帅哥_v1.0",
+                0.35,
+                1
+            ],
+            "_widget_cache_map": {
+                "苏-FLUX小红书男生帅哥_v1.0": {
+                    "name": "苏-FLUX小红书男生帅哥_v1.0",
+                    "baseType": 19,
+                    "value": "44696d6b4f224523829f58ce1af9d5bd"
+                }
+            }
+        },
+        {
+            "id": 64,
+            "type": "LoraLoader",
+            "pos": {
+                "0": -132.11505126953125,
+                "1": -1508.794189453125
+            },
+            "size": {
+                "0": 315,
+                "1": 126
+            },
+            "flags": {},
+            "order": 17,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 85
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIPCLIP",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 86
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        98,
+                        118
+                    ]
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        99
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+                "完整版手部优化--手指完美修复系列2_F.1",
+                0.8,
+                1
+            ],
+            "_widget_cache_map": {
+                "完整版手部优化--手指完美修复系列2_F.1": {
+                    "name": "完整版手部优化--手指完美修复系列2_F.1",
+                    "baseType": 19,
+                    "value": "e8e5a9bf70224a1e9c669cc103e89262"
+                }
+            }
+        },
+        {
+            "id": 63,
+            "type": "LoraLoader",
+            "pos": {
+                "0": -132.11505126953125,
+                "1": -1696.6376953125
+            },
+            "size": {
+                "0": 315,
+                "1": 126
+            },
+            "flags": {},
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 77
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIPCLIP",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 79
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        85,
+                        90
+                    ]
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        86
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+                "去油光真实皮肤人像_v1",
+                0.8,
+                1
+            ],
+            "_widget_cache_map": {
+                "【精品】胖瘦人生镜像 LORA 创景器/减肥广告/故事影视_1.0": {
+                    "name": "【精品】胖瘦人生镜像 LORA 创景器/减肥广告/故事影视_1.0",
+                    "baseType": 19,
+                    "value": "bbf1aa8c5786438e929774ce554047e2"
+                },
+                "去油光真实皮肤人像_v1": {
+                    "name": "去油光真实皮肤人像_v1",
+                    "baseType": 19,
+                    "value": "8f50a187c14e4bb6bb7d011e4a8c8c4e"
+                }
+            }
+        },
+        {
+            "id": 70,
+            "type": "CFGGuider",
+            "pos": {
+                "0": 1504.3353271484375,
+                "1": -1343.42626953125
+            },
+            "size": {
+                "0": 315,
+                "1": 98
+            },
+            "flags": {},
+            "order": 24,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 158
+                },
+                {
+                    "label": "正面条件",
+                    "localized_name": "正面条件",
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 156
+                },
+                {
+                    "label": "负面条件",
+                    "localized_name": "负面条件",
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 157
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "引导",
+                    "localized_name": "引导器",
+                    "name": "GUIDER",
+                    "type": "GUIDER",
+                    "links": [
+                        159
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "CFGGuider"
+            },
+            "widgets_values": [
+                1
+            ]
+        },
+        {
+            "id": 42,
+            "type": "RandomNoise",
+            "pos": {
+                "0": 1504.264892578125,
+                "1": -1471.85693359375
+            },
+            "size": {
+                "0": 315,
+                "1": 82
+            },
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "噪波生成",
+                    "localized_name": "噪波",
+                    "name": "NOISE",
+                    "type": "NOISE",
+                    "links": [
+                        47
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "RandomNoise"
+            },
+            "widgets_values": [
+                567913653597979,
+                "randomize"
+            ]
+        },
+        {
+            "id": 44,
+            "type": "KSamplerSelect",
+            "pos": {
+                "0": 1501.1986083984375,
+                "1": -1190.7269287109375
+            },
+            "size": {
+                "0": 315,
+                "1": 58
+            },
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "采样器",
+                    "localized_name": "采样器",
+                    "name": "SAMPLER",
+                    "type": "SAMPLER",
+                    "links": [
+                        48
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "KSamplerSelect"
+            },
+            "widgets_values": [
+                "euler"
+            ]
+        },
+        {
+            "id": 46,
+            "type": "EmptyLatentImage",
+            "pos": {
+                "0": 1499.7713623046875,
+                "1": -897.4241333007812
+            },
+            "size": {
+                "0": 315,
+                "1": 106
+            },
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent",
+                    "name": "LATENT",
+                    "type": "LATENT",
+                    "slot_index": 0,
+                    "links": [
+                        50
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "EmptyLatentImage"
+            },
+            "widgets_values": [
+                512,
+                512,
+                1
+            ]
+        },
+        {
+            "id": 59,
+            "type": "KSampler",
+            "pos": {
+                "0": 2528.474609375,
+                "1": -1704.8909912109375
+            },
+            "size": {
+                "0": 357.5120849609375,
+                "1": 273.445556640625
+            },
+            "flags": {},
+            "order": 27,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 151
+                },
+                {
+                    "label": "正面条件",
+                    "localized_name": "正面条件",
+                    "name": "positive",
+                    "type": "CONDITIONING",
+                    "link": 64
+                },
+                {
+                    "label": "负面条件",
+                    "localized_name": "负面条件",
+                    "name": "negative",
+                    "type": "CONDITIONING",
+                    "link": 65
+                },
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent图像",
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 163
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent",
+                    "name": "LATENT",
+                    "type": "LATENT",
+                    "links": [
+                        164
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "KSampler"
+            },
+            "widgets_values": [
+                834840521948194,
+                "randomize",
+                30,
+                3.5,
+                "euler",
+                "simple",
+                0.7
+            ]
+        },
+        {
+            "id": 23,
+            "type": "SamplerCustomAdvanced",
+            "pos": {
+                "0": 1978.9041748046875,
+                "1": -1353.0955810546875
+            },
+            "size": {
+                "0": 350.3792419433594,
+                "1": 106
+            },
+            "flags": {},
+            "order": 25,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "噪波生成",
+                    "localized_name": "噪波",
+                    "name": "noise",
+                    "type": "NOISE",
+                    "link": 47
+                },
+                {
+                    "label": "引导",
+                    "localized_name": "引导器",
+                    "name": "guider",
+                    "type": "GUIDER",
+                    "link": 159
+                },
+                {
+                    "label": "采样器",
+                    "localized_name": "采样器",
+                    "name": "sampler",
+                    "type": "SAMPLER",
+                    "link": 48
+                },
+                {
+                    "label": "Sigmas",
+                    "localized_name": "西格玛",
+                    "name": "sigmas",
+                    "type": "SIGMAS",
+                    "link": 49
+                },
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent图像",
+                    "name": "latent_image",
+                    "type": "LATENT",
+                    "link": 50
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "输出",
+                    "localized_name": "Latent",
+                    "name": "output",
+                    "type": "LATENT",
+                    "links": [
+                        58
+                    ]
+                },
+                {
+                    "label": "降噪输出",
+                    "localized_name": "降噪Latent",
+                    "name": "denoised_output",
+                    "type": "LATENT",
+                    "links": []
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "SamplerCustomAdvanced"
+            },
+            "widgets_values": []
+        },
+        {
+            "id": 49,
+            "type": "VAEDecode",
+            "pos": {
+                "0": 2969.8388671875,
+                "1": -1242.620849609375
+            },
+            "size": {
+                "0": 210,
+                "1": 46
+            },
+            "flags": {},
+            "order": 28,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent",
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 164
+                },
+                {
+                    "label": "VAE",
+                    "localized_name": "vae",
+                    "name": "vae",
+                    "type": "VAE",
+                    "link": 51
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "图像",
+                    "localized_name": "图像",
+                    "name": "IMAGE",
+                    "type": "IMAGE",
+                    "slot_index": 0,
+                    "links": [
+                        52
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "VAEDecode"
+            },
+            "widgets_values": []
+        },
+        {
+            "id": 58,
+            "type": "LatentUpscaleBy",
+            "pos": {
+                "0": 2376.748779296875,
+                "1": -1347.8795166015625
+            },
+            "size": {
+                "0": 315,
+                "1": 82
+            },
+            "flags": {},
+            "order": 26,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent",
+                    "name": "samples",
+                    "type": "LATENT",
+                    "link": 58
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "Latent",
+                    "localized_name": "Latent",
+                    "name": "LATENT",
+                    "type": "LATENT",
+                    "links": [
+                        163
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LatentUpscaleBy"
+            },
+            "widgets_values": [
+                "nearest-exact",
+                2
+            ]
+        },
+        {
+            "id": 60,
+            "type": "CLIPTextEncode",
+            "pos": {
+                "0": 754.3557739257812,
+                "1": -511.1302185058594
+            },
+            "size": {
+                "0": 422.84503173828125,
+                "1": 164.31304931640625
+            },
+            "flags": {},
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "CLIP",
+                    "localized_name": "clip",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 66
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "条件",
+                    "localized_name": "条件",
+                    "name": "CONDITIONING",
+                    "type": "CONDITIONING",
+                    "slot_index": 0,
+                    "links": [
+                        65,
+                        157
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "CLIPTextEncode"
+            },
+            "widgets_values": [
+                "ng_deepnegative_v1_75t,(badhandv4:1.2),EasyNegative,(worst quality:2),blur,less quality"
+            ]
+        },
+        {
+            "id": 62,
+            "type": "Note",
+            "pos": {
+                "0": 756.4183959960938,
+                "1": -888.8123168945312
+            },
+            "size": {
+                "0": 210,
+                "1": 88
+            },
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [],
+            "properties": {},
+            "widgets_values": [
+                "需改变性别词汇：\n如 男➡️man 25-year-old man\n   女➡️woman 18-year-old woman"
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+        },
+        {
+            "id": 31,
+            "type": "ApplyPulidFlux",
+            "pos": {
+                "0": -974.3617553710938,
+                "1": -1571.158447265625
+            },
+            "size": {
+                "0": 315,
+                "1": 226
+            },
+            "flags": {},
+            "order": 14,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "model",
+                    "localized_name": "model",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 185
+                },
+                {
+                    "label": "pulid_flux",
+                    "localized_name": "pulid_flux",
+                    "name": "pulid_flux",
+                    "type": "PULIDFLUX",
+                    "link": 26
+                },
+                {
+                    "label": "eva_clip",
+                    "localized_name": "eva_clip",
+                    "name": "eva_clip",
+                    "type": "EVA_CLIP",
+                    "link": 27
+                },
+                {
+                    "label": "face_analysis",
+                    "localized_name": "face_analysis",
+                    "name": "face_analysis",
+                    "type": "FACEANALYSIS",
+                    "link": 28
+                },
+                {
+                    "label": "image",
+                    "localized_name": "image",
+                    "name": "image",
+                    "type": "IMAGE",
+                    "link": 179
+                },
+                {
+                    "label": "attn_mask",
+                    "localized_name": "attn_mask",
+                    "name": "attn_mask",
+                    "shape": 7,
+                    "type": "MASK",
+                    "link": null
+                },
+                {
+                    "label": "options",
+                    "localized_name": "options",
+                    "name": "options",
+                    "shape": 7,
+                    "type": "OPTIONS",
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "MODEL",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        30
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "ApplyPulidFlux"
+            },
+            "widgets_values": [
+                0.8,
+                0,
+                1
+            ]
+        },
+        {
+            "id": 29,
+            "type": "LoadImage",
+            "pos": {
+                "0": -1552.328125,
+                "1": -951.5221557617188
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 314
+            },
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "图像",
+                    "localized_name": "图像",
+                    "name": "IMAGE",
+                    "type": "IMAGE",
+                    "links": []
+                },
+                {
+                    "label": "遮罩",
+                    "localized_name": "遮罩",
+                    "name": "MASK",
+                    "type": "MASK",
+                    "links": null
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoadImage"
+            },
+            "widgets_values": [
+                "20250905-090547.jpeg",
+                "image",
+                ""
+            ],
+            "_widget_cache_map": {
+                "006YtBYZgy1hgn89a9i9wj30k00k00tj.jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/1348e634088f42e5a563a11be050b628b5c34c73e872325597fc389b910b8b41.jpg",
+                    "name": "006YtBYZgy1hgn89a9i9wj30k00k00tj.jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/1348e634088f42e5a563a11be050b628b5c34c73e872325597fc389b910b8b41.jpg",
+                    "width": 690,
+                    "height": 690
+                },
+                "R-C (2).jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/28583b628123a33b171ffe3cf2e29c44bcc5f1154075ae8eff16a2d3d7edc87d.jpg",
+                    "name": "R-C (2).jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/28583b628123a33b171ffe3cf2e29c44bcc5f1154075ae8eff16a2d3d7edc87d.jpg",
+                    "width": 610,
+                    "height": 401
+                },
+                "300(1).jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/56b4804fa6aa64901c9d45965c14d5f83dee38c692be759fb62e58f539ab4638.jpg",
+                    "name": "300(1).jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/56b4804fa6aa64901c9d45965c14d5f83dee38c692be759fb62e58f539ab4638.jpg",
+                    "width": 435,
+                    "height": 415
+                },
+                "43F45A182DC508F00FBE63A396A3DA6A.jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/c5ecd3635e87ecbf8494327b36b05cc1018ab224132da3183084a8721f149a09.jpg",
+                    "name": "43F45A182DC508F00FBE63A396A3DA6A.jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/c5ecd3635e87ecbf8494327b36b05cc1018ab224132da3183084a8721f149a09.jpg",
+                    "width": 816,
+                    "height": 692
+                },
+                "300.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/be89a14cd53f2dc68d1bb8d3324c544aa35ecc2ef23acaa86010a453798346c5.jpeg",
+                    "name": "300.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/be89a14cd53f2dc68d1bb8d3324c544aa35ecc2ef23acaa86010a453798346c5.jpeg",
+                    "width": 240,
+                    "height": 300
+                },
+                "OIP-C.OATbmNn6UUMLcU7QfA7xHgHaE3.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/4b2d204b7bdfb887e11129ccc3be5051fe7c5e24bee5195f290c16fce548aacb.jpeg",
+                    "name": "OIP-C.OATbmNn6UUMLcU7QfA7xHgHaE3.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/4b2d204b7bdfb887e11129ccc3be5051fe7c5e24bee5195f290c16fce548aacb.jpeg",
+                    "width": 474,
+                    "height": 311
+                },
+                "20250905-090547.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/08b85c4a3ccf4caaca0a816340b39b079026aff6a1dd2f6a4dc8774501e40fbc.jpeg",
+                    "name": "20250905-090547.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/08b85c4a3ccf4caaca0a816340b39b079026aff6a1dd2f6a4dc8774501e40fbc.jpeg",
+                    "width": 960,
+                    "height": 814
+                }
+            }
+        },
+        {
+            "id": 61,
+            "type": "LoadImage",
+            "pos": {
+                "0": -1554.0460205078125,
+                "1": -579.844482421875
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 314
+            },
+            "flags": {},
+            "order": 10,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "图像",
+                    "localized_name": "图像",
+                    "name": "IMAGE",
+                    "type": "IMAGE",
+                    "links": [
+                        179
+                    ]
+                },
+                {
+                    "label": "遮罩",
+                    "localized_name": "遮罩",
+                    "name": "MASK",
+                    "type": "MASK",
+                    "links": null
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoadImage"
+            },
+            "widgets_values": [
+                "OIP-C.g2ngxdekzqEp-XvtP6lMMgHaG1.jpeg",
+                "image",
+                ""
+            ],
+            "_widget_cache_map": {
+                "006YtBYZgy1hgn89a9i9wj30k00k00tj.jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/1348e634088f42e5a563a11be050b628b5c34c73e872325597fc389b910b8b41.jpg",
+                    "name": "006YtBYZgy1hgn89a9i9wj30k00k00tj.jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/1348e634088f42e5a563a11be050b628b5c34c73e872325597fc389b910b8b41.jpg",
+                    "width": 690,
+                    "height": 690
+                },
+                "20250905-103723.jpg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/5e42a843279a4986929f52b4b0db8047c55e47c0b10c0644ab724ce249592c66.jpg",
+                    "name": "20250905-103723.jpg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/5e42a843279a4986929f52b4b0db8047c55e47c0b10c0644ab724ce249592c66.jpg",
+                    "width": 500,
+                    "height": 700
+                },
+                "R-C.b8813065d1e5c81bc6304b389b696d36.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/5a39074f4a5c249968356cc029ea6ecdf6e97c9f049db77e921279e08ae9bb61.jpeg",
+                    "name": "R-C.b8813065d1e5c81bc6304b389b696d36.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/5a39074f4a5c249968356cc029ea6ecdf6e97c9f049db77e921279e08ae9bb61.jpeg",
+                    "width": 600,
+                    "height": 327
+                },
+                "OIP-C.r89EMi4jRyJLO3vqS3afiAHaHa.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/d6efaf31653b8778f82c156c807d97d9ceda0deb6c0ee05f1bbc365bf46dcad6.jpeg",
+                    "name": "OIP-C.r89EMi4jRyJLO3vqS3afiAHaHa.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/d6efaf31653b8778f82c156c807d97d9ceda0deb6c0ee05f1bbc365bf46dcad6.jpeg",
+                    "width": 474,
+                    "height": 474
+                },
+                "OIP-C.fpeeDGAzv_m5iM3Md_oiJQAAAA.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/c7d3110eb8a1d7838b65696b4323e4b89d0a3f29755d084ba23f51af23894ce3.jpeg",
+                    "name": "OIP-C.fpeeDGAzv_m5iM3Md_oiJQAAAA.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/c7d3110eb8a1d7838b65696b4323e4b89d0a3f29755d084ba23f51af23894ce3.jpeg",
+                    "width": 259,
+                    "height": 336
+                },
+                "OIP-C.g2ngxdekzqEp-XvtP6lMMgHaG1.jpeg": {
+                    "value": "img/7af8da79df9b4e1cb14f9aef785c876c/56783c101910b90df458dab1adcbb5ab052d5549b47b9dfc51f170550c932619.jpeg",
+                    "name": "OIP-C.g2ngxdekzqEp-XvtP6lMMgHaG1.jpeg",
+                    "url": "https://liblibai-tmp-image.liblib.cloud/img/7af8da79df9b4e1cb14f9aef785c876c/56783c101910b90df458dab1adcbb5ab052d5549b47b9dfc51f170550c932619.jpeg",
+                    "width": 474,
+                    "height": 437
+                }
+            }
+        },
+        {
+            "id": 68,
+            "type": "LoraLoader",
+            "pos": {
+                "0": -132.11505126953125,
+                "1": -870.0927734375
+            },
+            "size": {
+                "0": 315,
+                "1": 126
+            },
+            "flags": {},
+            "order": 20,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "model",
+                    "type": "MODEL",
+                    "link": 108
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIPCLIP",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 109
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        146,
+                        151,
+                        152,
+                        158
+                    ]
+                },
+                {
+                    "label": "CLIP",
+                    "localized_name": "CLIP",
+                    "name": "CLIP",
+                    "type": "CLIP",
+                    "links": [
+                        147
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "LoraLoader"
+            },
+            "widgets_values": [
+                "苏-FLUX小红书极致真实_v1.0",
+                0.3,
+                0.5
+            ],
+            "_widget_cache_map": {
+                "苏-FLUX小红书极致真实_v1.0": {
+                    "name": "苏-FLUX小红书极致真实_v1.0",
+                    "baseType": 19,
+                    "value": "81c0eec12b494ac19455ab9effd9a929"
+                }
+            }
+        },
+        {
+            "id": 18,
+            "type": "CLIPTextEncode",
+            "pos": {
+                "0": 751.00048828125,
+                "1": -749.7557373046875
+            },
+            "size": {
+                "0": 422.84503173828125,
+                "1": 164.31304931640625
+            },
+            "flags": {},
+            "order": 23,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "CLIP",
+                    "localized_name": "clip",
+                    "name": "clip",
+                    "type": "CLIP",
+                    "link": 147
+                }
+            ],
+            "outputs": [
+                {
+                    "label": "条件",
+                    "localized_name": "条件",
+                    "name": "CONDITIONING",
+                    "type": "CONDITIONING",
+                    "slot_index": 0,
+                    "links": [
+                        64,
+                        156
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "CLIPTextEncode"
+            },
+            "widgets_values": [
+                "High quality,25-year-old woman,doctor,real skin,realistic lighting,"
+            ]
+        },
+        {
+            "id": 71,
+            "type": "UNETLoader",
+            "pos": {
+                "0": -1829.3321533203125,
+                "1": -1558.0235595703125
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 82
+            },
+            "flags": {},
+            "order": 11,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": [
+                        185
+                    ]
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "UNETLoader"
+            },
+            "widgets_values": [
+                "基础算法_F.1",
+                "fp8_e5m2"
+            ],
+            "_widget_cache_map": {
+                "基础算法_F.1": {
+                    "name": "基础算法_F.1",
+                    "baseType": 19,
+                    "value": "412b427ddb674b4dbab9e5abd5ae6057"
+                },
+                "F.1基础模型_fp16": {
+                    "name": "F.1基础模型_fp16",
+                    "baseType": 19,
+                    "value": "96c20952b98b474dbd500dddfc08002b"
+                },
+                "Azer_极限写实亚洲摄影模型_V1": {
+                    "name": "Azer_极限写实亚洲摄影模型_V1",
+                    "baseType": 19,
+                    "value": "745f84bb958243e0a2d421da28292048"
+                }
+            }
+        },
+        {
+            "id": 40,
+            "type": "Fast Bypasser (rgthree)",
+            "pos": {
+                "0": 418.33514404296875,
+                "1": -1701.6495361328125
+            },
+            "size": {
+                "0": 430.36322021484375,
+                "1": 298
+            },
+            "flags": {},
+            "order": 22,
+            "mode": 0,
+            "inputs": [
+                {
+                    "dir": 3,
+                    "name": "LoRA加载器",
+                    "type": "*",
+                    "link": 90
+                },
+                {
+                    "dir": 3,
+                    "name": "LoRA加载器",
+                    "type": "*",
+                    "link": 118
+                },
+                {
+                    "dir": 3,
+                    "name": "LoRA加载器",
+                    "type": "*",
+                    "link": 120
+                },
+                {
+                    "dir": 3,
+                    "name": "LoRA加载器",
+                    "type": "*",
+                    "link": 121
+                },
+                {
+                    "dir": 3,
+                    "name": "LoRA加载器",
+                    "type": "*",
+                    "link": 152
+                },
+                {
+                    "dir": 3,
+                    "name": "",
+                    "type": "*",
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "dir": 4,
+                    "label": "可选连接",
+                    "name": "OPT_CONNECTION",
+                    "type": "*",
+                    "links": []
+                }
+            ],
+            "properties": {
+                "toggleRestriction": "default",
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65
+            }
+        },
+        {
+            "id": 50,
+            "type": "SaveImage",
+            "pos": {
+                "0": 3312.208740234375,
+                "1": -1229.99560546875
+            },
+            "size": {
+                "0": 376.9168701171875,
+                "1": 417.49945068359375
+            },
+            "flags": {},
+            "order": 29,
+            "mode": 0,
+            "inputs": [
+                {
+                    "label": "图像",
+                    "localized_name": "图片",
+                    "name": "images",
+                    "type": "IMAGE",
+                    "link": 52
+                }
+            ],
+            "outputs": [],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "SaveImage"
+            },
+            "widgets_values": [
+                "ComfyUI",
+                ""
+            ]
+        },
+        {
+            "id": 15,
+            "type": "UNETLoader",
+            "pos": {
+                "0": -1832.002197265625,
+                "1": -1732.479248046875
+            },
+            "size": {
+                "0": 365.4000244140625,
+                "1": 82
+            },
+            "flags": {},
+            "order": 12,
+            "mode": 0,
+            "inputs": [],
+            "outputs": [
+                {
+                    "label": "模型",
+                    "localized_name": "模型",
+                    "name": "MODEL",
+                    "type": "MODEL",
+                    "links": []
+                }
+            ],
+            "properties": {
+                "enableTabs": false,
+                "tabWidth": 65,
+                "tabXOffset": 10,
+                "hasSecondTab": false,
+                "secondTabText": "Send Back",
+                "secondTabOffset": 80,
+                "secondTabWidth": 65,
+                "Node name for S&R": "UNETLoader"
+            },
+            "widgets_values": [
+                "Azer_极限写实亚洲摄影模型_V1",
+                "fp8_e5m2"
+            ],
+            "_widget_cache_map": {
+                "基础算法_F.1": {
+                    "name": "基础算法_F.1",
+                    "baseType": 19,
+                    "value": "412b427ddb674b4dbab9e5abd5ae6057"
+                },
+                "F.1基础模型_fp16": {
+                    "name": "F.1基础模型_fp16",
+                    "baseType": 19,
+                    "value": "96c20952b98b474dbd500dddfc08002b"
+                },
+                "Azer_极限写实亚洲摄影模型_V1": {
+                    "name": "Azer_极限写实亚洲摄影模型_V1",
+                    "baseType": 19,
+                    "value": "745f84bb958243e0a2d421da28292048"
+                }
+            }
+        }
+    ],
+    "links": [
+        [
+            26,
+            26,
+            0,
+            31,
+            1,
+            "PULIDFLUX"
+        ],
+        [
+            27,
+            27,
+            0,
+            31,
+            2,
+            "EVA_CLIP"
+        ],
+        [
+            28,
+            28,
+            0,
+            31,
+            3,
+            "FACEANALYSIS"
+        ],
+        [
+            30,
+            31,
+            0,
+            32,
+            0,
+            "*"
+        ],
+        [
+            47,
+            42,
+            0,
+            23,
+            0,
+            "NOISE"
+        ],
+        [
+            48,
+            44,
+            0,
+            23,
+            2,
+            "SAMPLER"
+        ],
+        [
+            49,
+            45,
+            0,
+            23,
+            3,
+            "SIGMAS"
+        ],
+        [
+            50,
+            46,
+            0,
+            23,
+            4,
+            "LATENT"
+        ],
+        [
+            51,
+            48,
+            0,
+            49,
+            1,
+            "VAE"
+        ],
+        [
+            52,
+            49,
+            0,
+            50,
+            0,
+            "IMAGE"
+        ],
+        [
+            58,
+            23,
+            0,
+            58,
+            0,
+            "LATENT"
+        ],
+        [
+            64,
+            18,
+            0,
+            59,
+            1,
+            "CONDITIONING"
+        ],
+        [
+            65,
+            60,
+            0,
+            59,
+            2,
+            "CONDITIONING"
+        ],
+        [
+            66,
+            16,
+            0,
+            60,
+            0,
+            "CLIP"
+        ],
+        [
+            77,
+            32,
+            0,
+            63,
+            0,
+            "MODEL"
+        ],
+        [
+            79,
+            16,
+            0,
+            63,
+            1,
+            "CLIP"
+        ],
+        [
+            85,
+            63,
+            0,
+            64,
+            0,
+            "MODEL"
+        ],
+        [
+            86,
+            63,
+            1,
+            64,
+            1,
+            "CLIP"
+        ],
+        [
+            90,
+            63,
+            0,
+            40,
+            0,
+            "*"
+        ],
+        [
+            98,
+            64,
+            0,
+            66,
+            0,
+            "MODEL"
+        ],
+        [
+            99,
+            64,
+            1,
+            66,
+            1,
+            "CLIP"
+        ],
+        [
+            103,
+            66,
+            0,
+            67,
+            0,
+            "MODEL"
+        ],
+        [
+            104,
+            66,
+            1,
+            67,
+            1,
+            "CLIP"
+        ],
+        [
+            108,
+            67,
+            0,
+            68,
+            0,
+            "MODEL"
+        ],
+        [
+            109,
+            67,
+            1,
+            68,
+            1,
+            "CLIP"
+        ],
+        [
+            118,
+            64,
+            0,
+            40,
+            1,
+            "*"
+        ],
+        [
+            120,
+            66,
+            0,
+            40,
+            2,
+            "*"
+        ],
+        [
+            121,
+            67,
+            0,
+            40,
+            3,
+            "*"
+        ],
+        [
+            146,
+            68,
+            0,
+            45,
+            0,
+            "MODEL"
+        ],
+        [
+            147,
+            68,
+            1,
+            18,
+            0,
+            "CLIP"
+        ],
+        [
+            151,
+            68,
+            0,
+            59,
+            0,
+            "MODEL"
+        ],
+        [
+            152,
+            68,
+            0,
+            40,
+            4,
+            "*"
+        ],
+        [
+            156,
+            18,
+            0,
+            70,
+            1,
+            "CONDITIONING"
+        ],
+        [
+            157,
+            60,
+            0,
+            70,
+            2,
+            "CONDITIONING"
+        ],
+        [
+            158,
+            68,
+            0,
+            70,
+            0,
+            "MODEL"
+        ],
+        [
+            159,
+            70,
+            0,
+            23,
+            1,
+            "GUIDER"
+        ],
+        [
+            163,
+            58,
+            0,
+            59,
+            3,
+            "LATENT"
+        ],
+        [
+            164,
+            59,
+            0,
+            49,
+            0,
+            "LATENT"
+        ],
+        [
+            179,
+            61,
+            0,
+            31,
+            4,
+            "IMAGE"
+        ],
+        [
+            185,
+            71,
+            0,
+            31,
+            0,
+            "MODEL"
+        ]
+    ],
+    "groups": [
+        {
+            "id": 1,
+            "title": "男lora",
+            "bounding": [
+                -141.172607421875,
+                -1344.8846435546875,
+                335,
+                385.9089660644531
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+        },
+        {
+            "id": 2,
+            "title": "女lora",
+            "bounding": [
+                -140.7637481689453,
+                -943.6927490234375,
+                335,
+                209.60000610351562
+            ],
+            "color": "#3f789e",
+            "font_size": 24,
+            "flags": {}
+        }
+    ],
+    "config": {},
+    "extra": {
+        "ds": {
+            "scale": 0.6727499949325617,
+            "offset": [
+                2397.7899104739604,
+                2047.8264276310747
+            ]
+        },
+        "linkExtensions": [
+            {
+                "id": 64,
+                "parentId": 3
+            },
+            {
+                "id": 65,
+                "parentId": 5
+            },
+            {
+                "id": 151,
+                "parentId": 11
+            },
+            {
+                "id": 185,
+                "parentId": 12
+            }
+        ],
+        "reroutes": [
+            {
+                "id": 3,
+                "pos": [
+                    2236.9111328125,
+                    -740.1840209960938
+                ],
+                "linkIds": [
+                    64
+                ]
+            },
+            {
+                "id": 5,
+                "pos": [
+                    2272.057861328125,
+                    -498.4223327636719
+                ],
+                "linkIds": [
+                    65
+                ]
+            },
+            {
+                "id": 11,
+                "pos": [
+                    1316.97705078125,
+                    -1663.267822265625
+                ],
+                "linkIds": [
+                    151
+                ]
+            },
+            {
+                "id": 12,
+                "pos": [
+                    -1218.64697265625,
+                    -1550.591064453125
+                ],
+                "linkIds": [
+                    185
+                ]
+            }
+        ],
+        "ue_links": []
+    },
+    "version": 0.4
+}
